@@ -91,3 +91,38 @@ newInstance: 弱类型。低效率。只能调用无参构造。
 new: 强类型。相对高效。能调用任何public构造。
 
 
+10.5 创建单例对象
+private static class instance; 重点在于instance是static的，无法二次初始化
+privite 构造方法
+public static newInstance 方法，调用构造对象，返回instance对象
+
+11. 字符遍历
+// 可以字符遍历，简写for循环
+for(char singleChar:charArr){
+//使用String的equals方法判断 是否一致
+if (String.valueOf(singleChar).equals(word))
+
+
+12. 十进制转二进制
+Integer.toBinaryString
+
+13. 随机数
+// random.nextInt(6)代表0,5之间的整数
+int iRandom = random.nextInt(6) + 1;
+
+14. Date和Calendar
+Date的方法基本都快被deprecated
+建议使用Calendar
+cYear.set(Calendar.YEAR,year);设置年月日，获取年月日都很方便
+
+14.1 获取每月最后一天，是先设置每月第一天，然后日期减一天
+cYear.add(Calendar.DATE,-1);、
+
+
+14.2 set(Calendar.Month)时，注意 0 代表一月，其他都是1就是1
+
+15. 使用HashSet给字符串去重
+HashSet<Character> hs = new HashSet<>();
+
+
+16. iterator遍历器，iterator.hasNext()和iterator.next()
