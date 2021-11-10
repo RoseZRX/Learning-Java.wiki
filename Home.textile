@@ -12,3 +12,16 @@ int x = (Integer) d;
 方式二：
 double d = 1.03;
 int x = new Double(d).intValue();
+
+方式三：（我实际用的）
+先把 d转成string，再获取小数点前字符，再用Integer.parseInt(s) ^_^
+
+2. 如何从键盘获取输入
+
+import java.util.Scanner;
+
+Scanner scanner = new Scanner(System.in);
+int a = scanner.nextInt();
+scanner.close();
+
+3. 
