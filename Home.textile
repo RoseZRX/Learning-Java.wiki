@@ -126,3 +126,30 @@ HashSet<Character> hs = new HashSet<>();
 
 
 16. iterator遍历器，iterator.hasNext()和iterator.next()
+
+17. 双向队列
+Deque<Guest> deque = new ArrayDeque<>();
+可以deque.addFirst()也可以addLast
+
+
+18. Iterator, HashSet, LinkedHashMap, Map, ArrayDeque,这些常用对象使用不够熟悉
+List<Integer> list = new ArrayList<>();
+Deque<Guest> deque = new ArrayDeque<>();
+ArrayDeque deque = new ArrayDeque();
+Map<Character, Integer> map = new LinkedHashMap<Character, Integer>();
+List<Customer> customers = new ArrayList<>();
+
+
+19. 集合排序，实现comparable方法还没完全理解
+Java 44 集合排序
+//write your code here......
+        customers.sort(new Comparator<Customer> (){
+            public int compare(Customer c1, Customer c2){
+                return c1.compareTo(c2);
+            }
+        });
+
+20. 冒泡排序
+两次for循环
+外层i遍历所有数字
+内层遍历0到length-i，把最大的顶到最上方
