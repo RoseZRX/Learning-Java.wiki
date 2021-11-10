@@ -5,3 +5,10 @@ Java-基础练习
 强转 
 double d = 1.03;
 int x = (int) d;
+
+不能
+int x = (Integer) d;
+
+方式二：
+double d = 1.03;
+int x = new Double(d).intValue();
