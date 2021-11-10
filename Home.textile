@@ -24,4 +24,35 @@ Scanner scanner = new Scanner(System.in);
 int a = scanner.nextInt();
 scanner.close();
 
-3. 
+3. 四舍五入
+方式一：Math.round(double)
+
+方式二：把d转成string，获取小数点后一位数字，判断是+1还是-1 ^_^
+
+4. switch(flag){
+case 'A': statement; break}
+
+记得要break;
+
+5. 判断字符串是否满足正则匹配
+String pattern = '';
+boolean str.matches(pattern);
+
+但正则规则还是很欠缺，需要网上查才能拼出来
+
+6. 基本类型primitive
+long是int进阶版
+double是float进阶版
+
+7. 求最小公倍数
+先计算最小公约数，可以少遍历一些。
+然后用x和y的乘积除以最小公约数
+
+
+网上建议使用欧几里得算法，辗转相除法
+x%y=的余数
+继续和小的取余，最后可以算出来两个的最小公约数
+效率会高一些
+
+
+8. 
