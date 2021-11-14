@@ -43,7 +43,9 @@ public class PrintBanner extends Banner implements Print {
 	@Override
 	public void printWeak() {
 		// TODO Auto-generated method stub
-//		super.xxx 和 xxx效果一样
+//		2. 在子类没有重写父类方法的时候，super.xxx 和 xxx效果一样
+//		如果重写了两个就有区别了
+//		super.showWithPraen()
 		super.showWithPraen();
 	}
 
