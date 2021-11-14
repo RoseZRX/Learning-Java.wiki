@@ -1,0 +1,64 @@
+package com.zrx.adapter;
+
+public class Banner {
+父类	
+	private String string;
+	
+	public Banner(String string) {
+		this.string = string;
+	}
+	
+	public void showWithPraen() {
+		
+		System.out.println("(" + string + ")");
+	}
+	
+	public void showWithAster() {
+		System.out.println("*" + string + "*");
+	}
+
+}
+
+子类
+
+package com.zrx.adapter;
+
+public class PrintBanner extends Banner implements Print {
+	
+	private String string;
+	
+	public PrintBanner(String string) {
+//		super(string);
+		this.string = string;
+		
+		
+		
+//		1. 如果子类的有参构造函数没有调用父类的有参构造函数，则会报错，因为
+//		在构造子类之前,就会先构造父类。但没有调用父类的有参构造函数，就会调用父类的无参构造函数
+//		但父类没有定义无参构造函数，所以报错。
+//		为什么父类没有定义有参构造函数的时候没有报错呢，因为没有定义，则系统会默认生成无参构造函数，但一旦自定义了有参构造函数，系统不会默认生成，所以子类调用父类无参构造函数时，会报错
+		
+	}
+
+	@Override
+	public void printWeak() {
+		// TODO Auto-generated method stub
+//		super.xxx 和 xxx效果一样
+		super.showWithPraen();
+	}
+
+	@Override
+	public void printStrong() {
+		// TODO Auto-generated method stub
+		super.showWithAster();
+	}
+
+}
+
+
+Exception in thread "main" java.lang.Error: Unresolved compilation problem: 
+	Implicit super constructor Banner() is undefined. Must explicitly invoke another constructor
+
+	at com.zrx.adapter.PrintBanner.<init>(PrintBanner.java:7)
+	at com.zrx.adapter.Main.main(Main.java:7)
+
